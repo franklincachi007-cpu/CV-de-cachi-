@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>José Carlos Cachi Flores | Portafolio</title>
+<meta name="description" content="Portafolio de José Carlos Cachi Flores, estudiante de Licenciatura en Ofimática en Puerto Quijarro, Santa Cruz, Bolivia. Ofimática, mantenimiento de barcazas y manejo de deslizador.">
+<meta property="og:title" content="José Carlos Cachi Flores | Portafolio">
+<meta property="og:description" content="Servicios de ofimática, mantenimiento de barcazas y manejo de deslizador en Puerto Quijarro.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%2314304F'/%3E%3Ctext x='50' y='66' font-size='46' font-family='Georgia,serif' fill='white' text-anchor='middle'%3EJC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#14304F; --deep:#0E2237; --steel:#566678; --mist:#EEF2F6; --line:#D3DCE5;
+  --water:#2B78A3; --ink:#1B2733; --white:#fff;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;font:400 1rem/1.6 var(--sans);color:var(--ink);background:var(--white)}
+a{color:var(--water)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--water);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+
+/* Navegación */
+.top{position:sticky;top:0;z-index:10;background:var(--white);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:1.5rem;height:52px;overflow-x:auto;white-space:nowrap}
+.top b{font:600 1.05rem var(--serif);color:var(--navy)}
+.top a{color:var(--steel);text-decoration:none;font-size:.9rem}
+.top a:hover{color:var(--navy)}
+.top ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0}
+
+/* Portada */
+.hero{background:var(--navy);color:var(--white);position:relative}
+.hero .wrap{display:grid;gap:2rem;padding-top:3rem;padding-bottom:4.5rem;align-items:center}
+.hero img{width:11rem;height:11rem;object-fit:cover;object-position:center top;border:4px solid rgba(255,255,255,.9);border-radius:50%;background:var(--deep)}
+.hero h1{font:600 clamp(2rem,6vw,3.4rem)/1.1 var(--serif);margin:0 0 .6rem;letter-spacing:-.01em}
+.hero .role{font-size:1.15rem;margin:0 0 .9rem;color:#D8E3EE}
+.hero .lead{max-width:34rem;margin:0 0 1.6rem;color:#C3D2E0}
+.hero .place{margin:1.4rem 0 0;font-size:.9rem;color:#A9BDD0}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.65rem 1.3rem;border-radius:6px;font:500 .95rem var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer}
+.btn.main{background:var(--white);color:var(--navy)}
+.btn.main:hover{background:var(--mist)}
+.btn.alt{border-color:rgba(255,255,255,.7);color:var(--white)}
+.btn.alt:hover{background:rgba(255,255,255,.12)}
+.hero .btn:focus-visible,.contact .btn:focus-visible{outline-color:#fff}
+.hero svg{position:absolute;left:0;bottom:-1px;width:100%;height:34px;display:block}
+
+/* Secciones */
+section{padding:3.5rem 0}
+section.tint{background:var(--mist)}
+h2{font:600 clamp(1.5rem,4vw,2rem)/1.2 var(--serif);color:var(--navy);margin:0 0 1.6rem}
+h3{font:600 1.05rem/1.35 var(--sans);margin:0 0 .35rem}
+p{margin:0 0 .8rem}
+.muted{color:var(--steel)}
+.about p{max-width:42rem;font-size:1.1rem}
+
+/* Servicios */
+.services{display:grid;gap:0;border-top:2px solid var(--navy)}
+.services>div{padding:1.4rem 0;border-bottom:1px solid var(--line)}
+.tag{display:inline-block;margin-top:.4rem;padding:.15rem .6rem;border-radius:999px;background:var(--navy);color:var(--white);font-size:.82rem;font-weight:500}
+
+/* Filas con fecha */
+.rows{border-top:2px solid var(--navy)}
+.row{display:grid;gap:.25rem;padding:1.2rem 0;border-bottom:1px solid var(--line)}
+.row .when{color:var(--steel);font-size:.92rem}
+.row ul{margin:.3rem 0 0;padding-left:1.2rem}
+.row.key{border-left:4px solid var(--water);padding-left:1rem;background:var(--white)}
+.row .where{margin:0;color:var(--steel)}
+
+/* Idiomas */
+.langs{display:flex;flex-wrap:wrap;gap:.75rem 2.5rem;margin:0;padding:0;list-style:none;border-top:2px solid var(--navy);padding-top:1.2rem}
+.langs li{font-size:1.05rem}
+.langs span{color:var(--steel)}
+
+/* Contacto */
+.contact{background:var(--deep);color:var(--white)}
+.contact h2{color:var(--white)}
+.contact p{color:#C3D2E0;max-width:32rem}
+.contact a.mail{color:#fff}
+
+footer{padding:1.4rem 0;font-size:.88rem;color:var(--steel);border-top:1px solid var(--line)}
+
+@media (min-width:700px){
+  .hero .wrap{grid-template-columns:1fr auto;padding-top:4.5rem;padding-bottom:6rem;gap:3rem}
+  .hero img{width:15rem;height:15rem;order:2}
+  .services{grid-template-columns:repeat(3,1fr);border-top:2px solid var(--navy)}
+  .services>div{padding:1.6rem 1.6rem 1.6rem 0;border-bottom:0;border-right:1px solid var(--line)}
+  .services>div+div{padding-left:1.6rem}
+  .services>div:last-child{border-right:0}
+  .row{grid-template-columns:13rem 1fr;gap:1.5rem}
+  .row.key{padding-left:1rem}
+  section{padding:4.5rem 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <nav class="wrap" aria-label="Principal">
+    <b>José Carlos Cachi</b>
+    <ul>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#experiencia">Experiencia</a></li>
+      <li><a href="#educacion">Educación</a></li>
+      <li><a href="#certificaciones">Certificaciones</a></li>
+      <li><a href="#idiomas">Idiomas</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <img src="foto-perfil.jpg" width="240" height="240" alt="Foto de José Carlos Cachi Flores">
+      <div>
+        <h1>José Carlos Cachi Flores</h1>
+        <p class="role">Estudiante de Licenciatura en Ofimática</p>
+        <p class="lead">Estudiante de ofimática con curso certificado de Microsoft Word. Responsable y ordenado, con experiencia laboral desde 2022.</p>
+        <div class="btns">
+          <a class="btn main" href="https://wa.me/59167634219?text=Hola%20Jos%C3%A9%20Carlos%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20contactarte." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+          <a class="btn alt" href="CV_Jose_Carlos_Cachi_Flores.pdf" download>Descargar CV</a>
+          <a class="btn alt" href="#servicios">Ver servicios</a>
+        </div>
+        <p class="place">Puerto Quijarro, Santa Cruz, Bolivia</p>
+      </div>
+    </div>
+    <svg viewBox="0 0 1200 34" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 C150 4 300 36 450 20 S750 4 900 20 1050 34 1200 18 V34 H0Z" fill="#fff"/></svg>
+  </div>
+
+  <section id="sobre-mi" class="about">
+    <div class="wrap">
+      <h2>Sobre mí</h2>
+      <p>Soy estudiante de ofimática a nivel licenciatura. Me considero una persona responsable y ordenada, y estoy en busca de nuevas experiencias laborales donde pueda aplicar lo que aprendo y seguir creciendo.</p>
+      <p class="muted">Trabajo desde 2022 en el mantenimiento de barcazas en Puerto Quijarro, y estudio en la Universidad Autónoma Gabriel René Moreno.</p>
+    </div>
+  </section>
+
+  <section id="servicios" class="tint">
+    <div class="wrap">
+      <h2>Servicios</h2>
+      <div class="services">
+        <div>
+          <h3>Ofimática</h3>
+          <p class="muted">Microsoft Word (curso certificado de 36 horas), digitación y apoyo administrativo.</p>
+        </div>
+        <div>
+          <h3>Limpieza y mantenimiento de barcazas</h3>
+          <p class="muted">Limpieza de bodega y de coffer, curación de fisuras y bombeo de agua.</p>
+        </div>
+        <div>
+          <h3>Manejo de deslizador y maniobras de barcazas</h3>
+          <p class="muted">Con licencia vigente.</p>
+          <span class="tag">Licencia vigente</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experiencia">
+    <div class="wrap">
+      <h2>Experiencia</h2>
+      <div class="rows">
+        <div class="row">
+          <div class="when">Enero 2022 – actualidad</div>
+          <div>
+            <h3>Limpieza de barcaza</h3>
+            <p class="where">La Boya S.R.L.</p>
+            <ul><li>Limpieza de bodega.</li><li>Limpieza de coffer.</li></ul>
+          </div>
+        </div>
+        <div class="row">
+          <div class="when">Enero 2022 – actualidad</div>
+          <div>
+            <h3>Mantenimiento de barcaza</h3>
+            <p class="where">Labores adicionales</p>
+            <ul><li>Curación de fisuras.</li><li>Bombeo de agua.</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="educacion" class="tint">
+    <div class="wrap">
+      <h2>Educación</h2>
+      <div class="rows">
+        <div class="row">
+          <div class="when">Abril 2023 – actualidad</div>
+          <div>
+            <h3>Licenciatura en Ofimática</h3>
+            <p class="where">Universidad Autónoma Gabriel René Moreno (UAGRM)</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="when">2020</div>
+          <div>
+            <h3>Bachiller en Humanidades</h3>
+            <p class="where">U.E. Cleydi Duran Yovio</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificaciones">
+    <div class="wrap">
+      <h2>Certificaciones</h2>
+      <div class="rows">
+        <div class="row key">
+          <div class="when">13 de octubre al 10 de noviembre de 2023</div>
+          <div>
+            <h3>Microsoft Word · 36 horas académicas</h3>
+            <p class="where">Universidad Autónoma Gabriel René Moreno, Facultad de Ciencias Contables, Auditoría, Sistemas, Control de Gestión y Finanzas.</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="when">Octubre de 2023</div>
+          <div>
+            <h3>Conferencia «Inteligencia Artificial ChatGPT» · 4 horas</h3>
+            <p class="where">Unidad Académica Germán Busch (UAGRM).</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="when">Diciembre de 2023</div>
+          <div>
+            <h3>Taller «Matemáticas – Errores Comunes Nunca Más» · 4 horas</h3>
+            <p class="where">Unidad Académica Germán Busch (UAGRM).</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="when">Mayo de 2025</div>
+          <div>
+            <h3>Ciclo de conferencias</h3>
+            <p class="where">Emprendimiento y redes sociales, inteligencia artificial, área portuaria y desarrollo personal. Carrera de Ofimática, Unidad Académica Germán Busch (UAGRM).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="idiomas" class="tint">
+    <div class="wrap">
+      <h2>Idiomas</h2>
+      <ul class="langs">
+        <li>Castellano <span>— nativo</span></li>
+        <li>Portugués <span>— medio</span></li>
+        <li>Inglés <span>— básico</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contacto" class="contact">
+    <div class="wrap">
+      <h2>Contacto</h2>
+      <p>¿Necesitas alguno de mis servicios? Escríbeme y te respondo.</p>
+      <div class="btns">
+        <a class="btn main" href="https://wa.me/59167634219?text=Hola%20Jos%C3%A9%20Carlos%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20contactarte." target="_blank" rel="noopener">WhatsApp +591 67634219</a>
+        <a class="btn alt" href="mailto:franklincachi007@gmail.com">franklincachi007@gmail.com</a>
+        <a class="btn alt" href="CV_Jose_Carlos_Cachi_Flores.pdf" download>Descargar CV</a>
+      </div>
+      <p style="margin-top:1.4rem">Puerto Quijarro, Santa Cruz, Bolivia</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 José Carlos Cachi Flores</div>
+</footer>
+
+</body>
+</html>
